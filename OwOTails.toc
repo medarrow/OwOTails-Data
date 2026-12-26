@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: OwOTails Data
+## Notes: Models, textures, icons and sounds used by OwOTails.dll. Contains no code.
+## Author: Mishi
+
+# Data only: no files to load.
